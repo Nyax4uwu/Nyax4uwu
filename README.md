@@ -23,7 +23,7 @@ Consistency > perfection. If something works and is readable, I’ll improve it 
 - Web: [nyax4uwu.github.io](https://nyax4uwu.github.io/)
 - GitHub: [Nyax4uwu](https://github.com/Nyax4uwu)  
 - X: [@Nyax4uwu](https://x.com/Nyax4uwu)  
-- Discord: `yourdiscordlink`  
+- Discord: [discord.gg/PRhFcctC82](https://discord.gg/PRhFcctC82)
 
 
 
